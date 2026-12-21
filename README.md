@@ -68,7 +68,7 @@
 
 | Role | Company | When |
 |---|---|---|
-| **Software Engineer, Full Stack** | CBQA Solutions · vendor for Bio-Rad Laboratories (US) 🇲🇽 | 2022 → now |
+| **Software Engineer, Full Stack** | CBQA Solutions · vendor for Bio-Rad Laboratories (US) 🇲🇽 🇺🇸 | 2022 → now |
 | Frontend Developer | Soldev 🇫🇷 | 2020 – 2022 |
 | Full Stack Developer | Cyberline Technologies 🇪🇸 | 2018 – 2019 |
 | Full Stack Developer | SatisFactor 🇨🇱 | 2017 – 2018 |
