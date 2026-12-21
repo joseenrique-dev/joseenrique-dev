@@ -23,6 +23,7 @@
 - 🧪 Quality first: **Playwright** E2E suites, **Jest** unit & integration tests, and CI/CD on CodePipeline and CircleCI
 - 🤖 Going deep on **AI-assisted engineering**: Claude Code, agents, MCP and workflow automation
 - 🎓 Computer Engineer · **M.Sc. in Health Informatics** · 9+ years in software across Mexico, France, Spain and Chile
+- ☁️ Certified: AWS Certified Developer – Associate [cite: [p13n-ltm](https://www.credly.com/badges/f338190e-283f-4415-81a2-a68aab4c3d00)]
 
 ### 🛠️ Most-Used Tech Stack
 
